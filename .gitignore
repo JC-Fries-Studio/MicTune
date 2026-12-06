@@ -1,0 +1,25 @@
+# Build outputs
+bin/
+obj/
+dist/
+release/
+out/
+*.dll
+!apo/MicTuneAPO.dll
+!plugin/MicTuneDynamics.dll
+*.pdb
+*.lib
+*.res
+*.exe
+*.zip
+*.sha256
+test-results.txt
+plugin/dyn_reference
+tests-linux/voice_test
+
+# Editors and Windows
+.vs/
+.vscode/
+*.user
+Thumbs.db
+Desktop.ini

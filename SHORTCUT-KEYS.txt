@@ -1,0 +1,33 @@
+MicTune 1.6.0 - shortcut keys (main window; press Alt plus the letter)
+
+Ctrl+Alt+M   Turn mono on or off from any app (beep: high on, low off)
+Alt+T        Turn on mono
+Alt+M        Microphone
+Alt+D        Mode (Best quality is the clearest)
+Alt+V        Volume, percent
+Alt+Q        Equalizer preset
+Alt+P        Compressor preset
+Alt+F        Fix weak S (S-boost) preset
+Alt+L        Voice clean-up preset (new in 1.3.0)
+Alt+Z        Customize voice clean-up: every value (new in 1.3.0)
+Alt+J        Install own mic filter, no Equalizer APO (new in 1.4.0, EXPERIMENTAL)
+Alt+Y        Remove own mic filter and restore the microphone (new in 1.4.0)
+Alt+S        Install own mic filter on ALL plugged-in microphones in one run, one audio restart (new in 1.6.0, EXPERIMENTAL)
+             Safe mode checkbox: no letter, reach it with Tab. On = the sound is not changed.
+Alt+E        Equalizer, compressor and S-boost settings
+Alt+N        Compare equalizer, compressor, S-boost and voice clean-up on and off
+Alt+H        Method (Equalizer APO or Virtual cable)
+Alt+C        Cable to play into (Virtual cable method): choose CABLE Input
+Alt+5        Test the microphone
+Alt+G        Play the comparison again
+Alt+R        Remove Equalizer APO setup
+Alt+W        Start with Windows
+Alt+K        Ctrl+Alt+M hotkey on or off
+Alt+I        Check for updates automatically
+Alt+O        Check for updates now
+Alt+U        Status
+Alt+B        About
+Alt+A        Hide to tray
+Alt+X        Exit
+
+Voice clean-up window (Alt+Z): Alt+P preset, Alt+H high-pass, Alt+N noise reduction, Alt+O noise gate on, Alt+T gate threshold, Alt+R gate range, Alt+D de-click, Alt+L limiter, Alt+F turn voice clean-up off, Alt+C close.

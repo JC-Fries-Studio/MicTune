@@ -1,0 +1,12 @@
+MicTune 1.4.0 and later
+Copyright (c) 2026 John Carlo Rayo / JC Fries Studio.
+
+MicTune is free software. You can redistribute it and change it under the terms of the GNU General Public License, version 2, or (at your option) any later version, as published by the Free Software Foundation. The full text of version 2 is in COPYING.txt.
+
+MicTune is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY, without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+This applies to everything in this package: MicTune.exe, MicTuneDynamics.dll, MicTuneAPO.dll and their source files. The source code is in the source zip and in the GitHub repository JC-Fries-Studio/MicTune. If you get a MicTune file from someone, you are entitled to the matching source under the GPL.
+
+Why GPL: MicTuneAPO.dll is built on the design of Equalizer APO (https://sourceforge.net/projects/equalizerapo/, Copyright Jonas Thedering, GNU GPL v2 or later). The owner chose to license the whole of MicTune under GPL v2 or later. See NOTICE.txt.
+
+Third-party software keeps its own license. See LICENSES.txt.

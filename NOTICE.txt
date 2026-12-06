@@ -1,0 +1,19 @@
+MicTune 1.4.0 - NOTICE
+
+1. Equalizer APO
+MicTuneAPO.dll (apo/MicTuneAPO.cpp) is an audio processing object for the Windows audio engine, built on the design of Equalizer APO by Jonas Thedering (https://sourceforge.net/projects/equalizerapo/, source mirror https://github.com/mirror/equalizerapo). Equalizer APO is licensed under the GNU General Public License version 2 or (at your option) any later version.
+What MicTune takes from Equalizer APO: the way an APO is attached to a microphone (the FxProperties slot names and the effect GUIDs that Equalizer APO uses, which MicTune needs to detect and avoid it), and the general COM structure. MicTuneAPO.cpp itself was written for MicTune. It does not use Equalizer APO's CLSID, folder or registry keys, and MicTune refuses to install on a microphone where Equalizer APO is attached.
+Because of this lineage, MicTune is released under GPL v2 or later as a whole (see LICENSE and COPYING.txt). Equalizer APO's copyright and license notices are kept here. Changes and additions are by John Carlo Rayo / JC Fries Studio, 2026.
+Equalizer APO is not included in MicTune and is not changed by it.
+
+2. Microsoft Windows SDK headers
+MicTuneAPO.dll is compiled against audioenginebaseapo.h, AudioAPOTypes.h and audiomediatype.h from the Microsoft.Windows.SDK.CPP NuGet package. They are not part of the source zip. See apo/build-apo.sh.
+
+3. NAudio (MIT)
+MicTune.exe uses NAudio, Copyright 2020 Mark Heath, MIT License. The MIT license is compatible with GPL v2 or later. The notice is in LICENSES.txt.
+
+4. Zig
+The DLL is built with the Zig toolchain (zig c++, target x86_64-windows-gnu). It links only against Windows system libraries (ole32, advapi32, KERNEL32 and the Universal CRT). No mingw runtime is copied into the DLL package.
+
+5. Microsoft .NET runtime and Windows Forms (MIT)
+From 1.6.0 MicTune.exe is a self-contained build: it contains the Microsoft .NET 10 runtime and Windows Forms libraries, which are MIT licensed (Copyright (c) .NET Foundation and Contributors / Microsoft). The MIT license is compatible with GPL v2 or later. See LICENSES.txt.
