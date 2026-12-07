@@ -21,8 +21,8 @@ MicTune 1.6.0 and later include their own .NET runtime (no separate install). Fo
 - Equalizer and compressor in MicTune's own Equalizer APO plugin, with presets and a settings window.
 - S-boost (1.2.3 adds the screen and presets; Virtual cable and Test mirror it): the plugin lifts the "s" band only while an "s" is heard, for a weak or muffled "s".
 - Voice clean-up, also in C for the future Windows audio plugin (`plugin/mm_voice.h`, checked against the C# code by `tests-linux/voice_test.c`) (1.3.0, Virtual cable method): high-pass, de-click, noise reduction, noise gate and a final limiter, with presets Off, Light, Voice, Strong noise and Custom (Alt+L, and Alt+Z for every value). The code is `src/VoiceClean.cs`.
-- Turn mono on and off with Ctrl+Alt+M from any app, with a beep.
-- Starts with Windows in the notification area.
+- Turn mono on and off with Ctrl+Alt+M while the MicTune window is focused (not system-wide since 1.6.1), with a beep.
+- Does not start with Windows (start it yourself when you want it).
 - Automatic updates from this repository's GitHub Releases, checked with SHA-256.
 
 ## S-boost
