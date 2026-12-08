@@ -3,7 +3,7 @@
 # Needs: .NET 10 SDK, mingw-w64 (or a ready plugin/MicTuneDynamics.dll) (x86_64-w64-mingw32-gcc), gcc, nsis (makensis), zip.
 set -e
 cd "$(dirname "$0")"
-V=1.7.0.5
+V=1.7.2.0
 export PATH="$HOME/.dotnet:$PATH"
 OUT="$(pwd)/out"
 rm -rf "$OUT" dist && mkdir -p "$OUT" dist/MicTune
@@ -30,7 +30,7 @@ gcc -O2 -fPIC -shared -o tests-linux/MicTuneTestVst.so apo/MicTuneTestVst.c && g
 gcc -O2 -o tests-linux/vst_link_test tests-linux/vst_link_test.c -lm && tests-linux/vst_link_test | tail -2 || { echo "VST LINK TEST FAILED"; exit 1; }
 
 dotnet publish src/MicTune.csproj -c Release -o dist/publish -warnaserror | tail -2
-cp dist/publish/MicTune.exe apo/MicTuneAPO.dll apo/MicTuneVstHost.exe apo/MicTuneTestVst.dll publish/README.txt publish/LICENSES.txt publish/NOTICE.txt publish/COPYING.txt publish/diagnose.bat publish/diagnose.ps1 publish/use-1.6.2-filter.bat dist/MicTune/
+cp dist/publish/MicTune.exe publish/nvdaControllerClient.dll publish/NVDA-CONTROLLER-CLIENT-LICENSE.txt apo/MicTuneAPO.dll apo/MicTuneVstHost.exe apo/MicTuneTestVst.dll publish/README.txt publish/LICENSES.txt publish/NOTICE.txt publish/COPYING.txt publish/diagnose.bat publish/diagnose.ps1 publish/use-1.6.2-filter.bat dist/MicTune/
 mkdir -p dist/MicTune/fallback && cp apo/fallback/MicTuneAPO-1.6.2.dll dist/MicTune/fallback/
 
 (cd installer && makensis -V2 -DSRCDIR=../dist/MicTune -DOUTFILE="$OUT/MicTune-$V-Setup.exe" MicTune.nsi)
@@ -41,7 +41,7 @@ mkdir -p dist/MicTune/fallback && cp apo/fallback/MicTuneAPO-1.6.2.dll dist/MicT
 mkdir -p dist/setup
 cp "$OUT/MicTune-$V-Setup.exe" publish/README.txt publish/LICENSES.txt publish/NOTICE.txt publish/COPYING.txt dist/setup/
 (cd dist/setup && zip -q -9 "$OUT/MicTune-$V-Setup.zip" MicTune-$V-Setup.exe README.txt LICENSES.txt NOTICE.txt COPYING.txt)
-(cd dist/MicTune && zip -q -9 "$OUT/MicTune-$V-portable.zip" MicTune.exe MicTuneAPO.dll MicTuneVstHost.exe MicTuneTestVst.dll use-1.6.2-filter.bat fallback/MicTuneAPO-1.6.2.dll diagnose.bat diagnose.ps1 README.txt LICENSES.txt NOTICE.txt COPYING.txt)
-zip -q -9 -r "$OUT/MicTune-$V-source.zip" apo COPYING.txt NOTICE.txt RELEASE-NOTES-$V.md RELEASE-NOTES-1.7.0.md RELEASE-NOTES-1.7.0.1.md RELEASE-NOTES-1.7.0.2.md VOICE-CLEANUP-GUIDE.txt SBOOST-TUNING.reg tests-linux src tests plugin installer publish/README.txt publish/LICENSES.txt build-release.sh README.md RELEASING.md RELEASE-NOTES-1.6.2.md RELEASE-NOTES-1.6.1.md RELEASE-NOTES-1.6.0.md RELEASE-NOTES-1.5.9.md RELEASE-NOTES-1.5.8.md RELEASE-NOTES-1.5.7.md RELEASE-NOTES-1.5.6.md RELEASE-NOTES-1.5.5.md RELEASE-NOTES-1.5.4.md RELEASE-NOTES-1.5.3.md RELEASE-NOTES-1.5.2.md RELEASE-NOTES-1.5.1.md RELEASE-NOTES-1.5.0.md RELEASE-NOTES-1.4.2.md RELEASE-NOTES-1.4.1.md RELEASE-NOTES-1.4.0.md RELEASE-NOTES-1.3.0.md RELEASE-NOTES-1.2.3.md publish/NOTICE.txt publish/COPYING.txt publish/diagnose.bat publish/diagnose.ps1 publish/use-1.6.2-filter.bat SHORTCUT-KEYS.txt LICENSE .gitignore \
+(cd dist/MicTune && zip -q -9 "$OUT/MicTune-$V-portable.zip" MicTune.exe nvdaControllerClient.dll NVDA-CONTROLLER-CLIENT-LICENSE.txt MicTuneAPO.dll MicTuneVstHost.exe MicTuneTestVst.dll use-1.6.2-filter.bat fallback/MicTuneAPO-1.6.2.dll diagnose.bat diagnose.ps1 README.txt LICENSES.txt NOTICE.txt COPYING.txt)
+zip -q -9 -r "$OUT/MicTune-$V-source.zip" apo COPYING.txt NOTICE.txt RELEASE-NOTES-$V.md RELEASE-NOTES-1.7.1.0.md RELEASE-NOTES-1.7.0.5.md RELEASE-NOTES-1.7.0.md RELEASE-NOTES-1.7.0.1.md RELEASE-NOTES-1.7.0.2.md VOICE-CLEANUP-GUIDE.txt SBOOST-TUNING.reg tests-linux src tests plugin installer publish/README.txt publish/LICENSES.txt publish/nvdaControllerClient.dll publish/NVDA-CONTROLLER-CLIENT-LICENSE.txt build-release.sh README.md RELEASING.md RELEASE-NOTES-1.6.2.md RELEASE-NOTES-1.6.1.md RELEASE-NOTES-1.6.0.md RELEASE-NOTES-1.5.9.md RELEASE-NOTES-1.5.8.md RELEASE-NOTES-1.5.7.md RELEASE-NOTES-1.5.6.md RELEASE-NOTES-1.5.5.md RELEASE-NOTES-1.5.4.md RELEASE-NOTES-1.5.3.md RELEASE-NOTES-1.5.2.md RELEASE-NOTES-1.5.1.md RELEASE-NOTES-1.5.0.md RELEASE-NOTES-1.4.2.md RELEASE-NOTES-1.4.1.md RELEASE-NOTES-1.4.0.md RELEASE-NOTES-1.3.0.md RELEASE-NOTES-1.2.3.md publish/NOTICE.txt publish/COPYING.txt publish/diagnose.bat publish/diagnose.ps1 publish/use-1.6.2-filter.bat SHORTCUT-KEYS.txt LICENSE .gitignore \
   -x '*/bin/*' '*/obj/*' 'plugin/dyn_reference' 'tests-linux/voice_test' 'tests-linux/apo_glue_test' 'plugin/*.dll' 'plugin/*.res' 'apo/*.dll' 'apo/*.lib' 'apo/*.pdb'
 ls -la "$OUT"

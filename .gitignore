@@ -7,6 +7,7 @@ out/
 *.dll
 !apo/MicTuneAPO.dll
 !plugin/MicTuneDynamics.dll
+!publish/nvdaControllerClient.dll
 *.pdb
 *.lib
 *.res
