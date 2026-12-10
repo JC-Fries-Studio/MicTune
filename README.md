@@ -13,7 +13,7 @@ Get the newest version from the [Releases page](https://github.com/JC-Fries-Stud
 
 MicTune is not code-signed, so Windows SmartScreen may say "Windows protected your PC". Choose More info, then Run anyway.
 
-MicTune 1.6.0 and later include their own .NET runtime (no separate install). For mono in every app it uses Equalizer APO; VB-CABLE also works. The Read me first file (`publish/README.txt`) has every step and shortcut.
+MicTune 1.6.0 and later include their own .NET runtime (no separate install). Since 1.6.0 it does not use Equalizer APO: mono in every app comes from MicTune's own microphone filter (`apo/MicTuneAPO.cpp`, experimental, install it with Alt+J), and the virtual cable method also works. The Read me first file (`publish/README.txt`) has every step and shortcut.
 
 ## Features
 
@@ -75,5 +75,4 @@ Credits to JC Fries Studio.
 
 - `apo/` holds `MicTuneAPO.cpp`, the experimental audio processing object that runs the voice clean-up inside Windows (see `RELEASE-NOTES-1.4.0.md`). Build it with `apo/build-apo.sh` (Zig, plus Microsoft's three APO headers, see the script).
 - `src/OwnApo.cs` installs and removes it. The install and the rollback have not been run on Windows.
-- License: GNU GPL v2 or later (`LICENSE`, `COPYING.txt`, `NOTICE.txt`).
-
+- License: the MicTune License (`LICENSE`, `COPYING.txt`, `NOTICE.txt`). Free to download and use, including at paid events; not open source: no selling, sharing, changing or reverse engineering.
