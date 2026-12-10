@@ -1,12 +1,27 @@
-MicTune 1.4.0 and later
-Copyright (c) 2026 John Carlo Rayo / JC Fries Studio.
+MicTune License
+Copyright (c) 2026 JC Fries Studio. All rights reserved.
 
-MicTune is free software. You can redistribute it and change it under the terms of the GNU General Public License, version 2, or (at your option) any later version, as published by the Free Software Foundation. The full text of version 2 is in COPYING.txt.
+MicTune is free to download and use, but it is not open source. This license says exactly what you may and may not do with it.
 
-MicTune is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY, without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+1. What you may do
+You may download and install MicTune on any number of computers you own or use. You may use it for anything you like, including at paid events, in a venue, a school, a business, or in your own recordings and streams. Earning money with MicTune is allowed. Selling MicTune itself is not.
 
-This applies to everything in this package: MicTune.exe, MicTuneDynamics.dll, MicTuneAPO.dll and their source files. The source code is in the source zip and in the GitHub repository JC-Fries-Studio/MicTune. If you get a MicTune file from someone, you are entitled to the matching source under the GPL.
+2. What you may not do
+a. You may not sell, rent, lease or otherwise charge anyone for MicTune, and you may not include it in anything you sell.
+b. You may not give, share, upload, publish or redistribute MicTune or any part of it. Anyone who wants it downloads it from the official page.
+c. You may not change, translate or patch MicTune, and you may not make a modified version of it or share one.
+d. You may not reverse engineer, decompile or disassemble MicTune, or try to get its source code, except where the law says you may do so whatever this license says.
+e. You may not remove or hide this license, the copyright line, or the LICENSES.txt and NOTICE.txt files that come with MicTune.
+f. You may not use the names MicTune, Mono Mic or JC Fries Studio, or their logos, in a way that suggests you made MicTune or that JC Fries Studio approves of you.
 
-Why GPL: MicTuneAPO.dll is built on the design of Equalizer APO (https://sourceforge.net/projects/equalizerapo/, Copyright Jonas Thedering, GNU GPL v2 or later). The owner chose to license the whole of MicTune under GPL v2 or later. See NOTICE.txt.
+3. Parts written by other people keep their own licenses
+MicTune contains code written by other people: NAudio (MIT), the Microsoft .NET runtime and Windows Forms libraries (MIT), and the NVDA controller client (LGPL 2.1), which ships as a separate DLL next to MicTune.exe. Their licenses are printed in full in LICENSES.txt and they stay in force. Nothing here takes away a right their authors give you, and where their license and this one disagree about their code, theirs wins.
 
-Third-party software keeps its own license. See LICENSES.txt.
+4. Updates
+MicTune can check for and install a newer version from its official release page. A newer version may come with a new license, and that license applies from then on.
+
+5. No warranty
+MicTune comes as it is. To the extent the law allows, JC Fries Studio gives no warranty of any kind and is not liable for any loss or damage that comes from using MicTune or from not being able to use it, including lost or damaged audio, recordings, settings or files. Keep your own copy of anything you cannot afford to lose.
+
+6. Ending this license
+If you break these terms, your right to use MicTune ends, and you must stop using it and delete it. The parts about other people's licenses, warranty and liability stay in force after that.
