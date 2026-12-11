@@ -1,4 +1,4 @@
-MicTune 1.7.3.1
+MicTune 1.7.3.4
 Copyright (c) 2026 JC Fries Studio. All rights reserved. MicTune is free to download and use, but it is not open source: it is licensed under the MicTune License (see LICENSE and COPYING.txt). The third-party components below keep their own licences, and their notices must stay with MicTune.
 
 MicTune's own microphone filter (MicTuneAPO.dll) and all of MicTune's sound processing are MicTune's own code, written for MicTune by JC Fries Studio, 2026. See NOTICE.txt.
@@ -15,6 +15,8 @@ Microsoft .NET 10 runtime and Windows Forms libraries, Copyright (c) .NET Founda
 MicTune ships this library as a separate file:
 
 nvdaControllerClient.dll, 64-bit, version 2026.3.2 (https://download.nvaccess.org/releases/2026.3.2/nvda_2026.3.2_controllerClient.zip), Copyright NV Access Limited and contributors. GNU Lesser General Public License version 2.1. MicTune loads it at run time only to say "Mic muted" or "Mic on" through NVDA. It is not modified, not linked into MicTune.exe, and can be replaced by any other build of the same DLL. The full licence text follows, and the same text is in NVDA-CONTROLLER-CLIENT-LICENSE.txt.
+
+Where the source of that DLL is: the NVDA source at tag release-2026.3.2, https://github.com/nvaccess/nvda/tree/release-2026.3.2 , which builds the DLL from its nvdaHelper/client folder. A copy of that source is attached to the release as nvda-release-2026.3.2-source.tar.gz.
 
 		  GNU LESSER GENERAL PUBLIC LICENSE
 		       Version 2.1, February 1999
