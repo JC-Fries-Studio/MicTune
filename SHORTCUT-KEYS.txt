@@ -1,4 +1,4 @@
-MicTune 1.7.2.0 - shortcut keys (main window; press Alt plus the letter)
+MicTune 1.7.3.1 - shortcut keys (main window; press Alt plus the letter)
 
 Ctrl+Alt+M   Turn mono on or off, only while a MicTune window is focused (beep: high on, low off). No longer works from other apps (1.6.2)
 Ctrl+Alt+F10 Mute or unmute the DEFAULT microphone, from any program (new in 1.7.1.0, EXPERIMENTAL; MicTune must be running, hidden in the tray is fine). Spoken: Mic muted / Mic on. Keys can be changed.
