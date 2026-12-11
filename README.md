@@ -67,7 +67,7 @@ MicTune 1.7.3.0 and later do not build or ship a separate plugin DLL: the app do
 
 ## License
 
-Copyright (c) 2026 JC Fries Studio. All rights reserved. See [LICENSE](LICENSE). Third-party notices: `publish/LICENSES.txt`.
+Copyright (c) 2026 JC Fries Studio. All rights reserved. See [LICENSE](LICENSE). Third-party notices: `LICENSES.txt`.
 
 Credits to JC Fries Studio.
 
