@@ -75,4 +75,4 @@ Credits to JC Fries Studio.
 
 - `apo/` holds `MicTuneAPO.cpp`, the experimental audio processing object that runs the voice clean-up inside Windows. Build it with `apo/build-apo.sh` (Zig, plus Microsoft's three APO headers, see the script).
 - `src/OwnApo.cs` installs and removes it. The install and the rollback have not been run on Windows.
-- License: the MicTune License (`LICENSE`, `COPYING.txt`, `NOTICE.txt`). Free to download and use, including at paid events; not open source: no selling, sharing, changing or reverse engineering.
+- License: the MicTune License (`LICENSE`, `COPYING.txt`, `NOTICE.txt`). Free to download and use; not open source: no selling, sharing, changing or reverse engineering.
