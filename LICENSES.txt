@@ -1,7 +1,7 @@
-MicTune 1.7.3.0
+MicTune 1.7.3.1
 Copyright (c) 2026 JC Fries Studio. All rights reserved. MicTune is free to download and use, but it is not open source: it is licensed under the MicTune License (see LICENSE and COPYING.txt). The third-party components below keep their own licences, and their notices must stay with MicTune.
 
-MicTune's own microphone filter (MicTuneAPO.dll) and all of MicTune's sound processing are MicTune's own code, written for MicTune by John Carlo Rayo / JC Fries Studio, 2026. See NOTICE.txt.
+MicTune's own microphone filter (MicTuneAPO.dll) and all of MicTune's sound processing are MicTune's own code, written for MicTune by JC Fries Studio, 2026. See NOTICE.txt.
 
 MicTune uses these open-source libraries:
 
