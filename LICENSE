@@ -1,27 +1,44 @@
 MicTune License
 Copyright (c) 2026 JC Fries Studio. All rights reserved.
 
-MicTune is free to download and use, but it is not open source. This license says exactly what you may and may not do with it.
+MicTune is a Windows app for microphones: it turns a stereo microphone into one clear channel, adds an
+equalizer and a compressor, and can run its own filter inside Windows. You may download it and use it for
+free. It is not open source, and this page is the whole of the permission you get.
 
-1. What you may do
-You may download and install MicTune on any number of computers you own or use. You may use it for anything you like, including at paid events, in a venue, a school, a business, or in your own recordings and streams. Earning money with MicTune is allowed. Selling MicTune itself is not.
+1. Using MicTune
+Install MicTune on any computer you own or use, as many as you like, and use it as much as you like, for
+your own recordings and streams. That permission is for using the app, not for passing it on to anyone
+else.
 
-2. What you may not do
-a. You may not sell, rent, lease or otherwise charge anyone for MicTune, and you may not include it in anything you sell.
-b. You may not give, share, upload, publish or redistribute MicTune or any part of it. Anyone who wants it downloads it from the official page.
-c. You may not change, translate or patch MicTune, and you may not make a modified version of it or share one.
-d. You may not reverse engineer, decompile or disassemble MicTune, or try to get its source code, except where the law says you may do so whatever this license says.
-e. You may not remove or hide this license, the copyright line, or the LICENSES.txt and NOTICE.txt files that come with MicTune.
-f. You may not use the names MicTune, Mono Mic or JC Fries Studio, or their logos, in a way that suggests you made MicTune or that JC Fries Studio approves of you.
+2. What the permission does not cover
+a. Charging for it. You may not sell, rent, lease or otherwise charge anyone for MicTune, and you may not
+   put it inside anything you sell.
+b. Passing it on. You may not give, share, upload, publish or redistribute MicTune or any part of it,
+   including its filter DLL. Anyone who wants MicTune downloads it from the official page.
+c. Changing it. You may not change, translate or patch MicTune, and you may not make a modified version of
+   it or share one.
+d. Looking inside. You may not reverse engineer, decompile or disassemble MicTune, or try to recover its
+   source code, except where the law gives you that right whatever this licence says.
+e. Taking the notices off. You may not remove or hide this licence, the copyright line, or the LICENSES.txt
+   and NOTICE.txt files that come with MicTune.
+f. The names. MicTune, Mono Mic, JC Fries Studio and their logos stay JC Fries Studio's. You may not use
+   them in a way that suggests you made MicTune or that JC Fries Studio approves of you.
 
-3. Parts written by other people keep their own licenses
-MicTune contains code written by other people: NAudio (MIT), the Microsoft .NET runtime and Windows Forms libraries (MIT), and the NVDA controller client (LGPL 2.1), which ships as a separate DLL next to MicTune.exe. Their licenses are printed in full in LICENSES.txt and they stay in force. Nothing here takes away a right their authors give you, and where their license and this one disagree about their code, theirs wins.
+3. Code inside MicTune that belongs to other people
+MicTune ships NAudio (MIT), parts of the Microsoft .NET runtime and Windows Forms (MIT), and the NVDA
+controller client (LGPL 2.1), which sits as a separate DLL next to MicTune.exe. Those licences are printed
+in full in LICENSES.txt and they stay in force. Nothing here takes away a right their authors give you, and
+where their licence and this one disagree about their code, theirs wins.
 
-4. Updates
-MicTune can check for and install a newer version from its official release page. A newer version may come with a new license, and that license applies from then on.
+4. Newer versions
+MicTune can check for and install a newer version from its official release page. A newer version may come
+with a different licence, and that one applies from then on.
 
 5. No warranty
-MicTune comes as it is. To the extent the law allows, JC Fries Studio gives no warranty of any kind and is not liable for any loss or damage that comes from using MicTune or from not being able to use it, including lost or damaged audio, recordings, settings or files. Keep your own copy of anything you cannot afford to lose.
+MicTune comes as it is. As far as the law allows, JC Fries Studio gives no warranty of any kind and is not
+liable for any loss or damage that comes from using MicTune or from being unable to use it, including lost
+or damaged audio, recordings, settings or files. Keep your own copy of anything you cannot afford to lose.
 
-6. Ending this license
-If you break these terms, your right to use MicTune ends, and you must stop using it and delete it. The parts about other people's licenses, warranty and liability stay in force after that.
+6. When the permission ends
+If you break these terms, your permission to use MicTune ends and you must stop using it and delete it.
+Section 3, section 5 and this section stay in force after that.
