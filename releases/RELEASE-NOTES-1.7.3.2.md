@@ -2,7 +2,7 @@
 
 Licence, naming and documentation release. The sound is the same as 1.7.2.2.
 
-This build carries the About screen's two buttons as plain links: Contact developer opens the issues page, Send feedback or make a request opens a new issue. There is no mail address in the app any more, and the placeholder constant for one is gone. The rest is the same as the 1.7.3.1 built just before it, which was the 1.7.3.0 prepared before that under a new number: an earlier 1.7.3.0 was already up, and the updater would never offer a second build with the same version.
+This build carries the About screen: Contact developer opens the issues page, and Send feedback or make a request opens a small window inside the app and sends the message straight to JC Fries Studio, with no account and no mail program. There is no mail address in the app and no placeholder for one. The rest is the same as the 1.7.3.1 built just before it, which was the 1.7.3.0 prepared before that under a new number: an earlier 1.7.3.0 was already up, and the updater would never offer a second build with the same version.
 
 ## Licence
 
