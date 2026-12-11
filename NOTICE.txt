@@ -1,4 +1,4 @@
-MicTune 1.7.3.3 - NOTICE
+MicTune 1.7.3.4 - NOTICE
 
 1. MicTune microphone filter (MicTuneAPO.dll)
 MicTuneAPO.dll is MicTune's own audio processing object for the Windows audio engine, written for MicTune by JC Fries Studio, 2026. It is written against Microsoft's audio processing object documentation and samples: the IAudioProcessingObject, IAudioProcessingObjectRT, IAudioProcessingObjectConfiguration and IAudioSystemEffects2 interfaces, and the COM aggregation rules an audio processing object is created under. It contains no code from another audio processing object project.
@@ -20,6 +20,7 @@ From 1.6.0 MicTune.exe is a self-contained build: it contains the Microsoft .NET
 
 6. NVDA controller client (LGPL 2.1)
 From 1.7.1.0, nvdaControllerClient.dll (64-bit, version 2026.3.2 from https://download.nvaccess.org/releases/2026.3.2/nvda_2026.3.2_controllerClient.zip) is shipped next to MicTune.exe. It is copyright NV Access Limited and contributors and is licensed under the GNU Lesser General Public License 2.1 (NVDA-CONTROLLER-CLIENT-LICENSE.txt). MicTune loads it at run time only to say "Mic muted" or "Mic on" through NVDA. It is not modified, not linked into MicTune.exe, and can be replaced by any other build of the same DLL.
+Where the source of that DLL is: the NVDA source at tag release-2026.3.2, https://github.com/nvaccess/nvda/tree/release-2026.3.2 , which builds the DLL from its nvdaHelper/client folder. A copy of that source is attached to the release as nvda-release-2026.3.2-source.tar.gz.
 
 7. MicTune as a whole
 MicTune is free to download and use, but it is not open source. It is licensed under the MicTune License in LICENSE and COPYING.txt. The parts listed above keep their own licences and notices, and those notices stay with MicTune.
