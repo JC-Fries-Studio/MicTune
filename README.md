@@ -55,17 +55,15 @@ See [docs/RELEASING.md](docs/RELEASING.md) for how to publish a release so that 
 
 ## Layout
 
-- `src/`: the app (C#, WinForms, NAudio).
-- `plugin/`: the Equalizer APO plugin (C).
-- `installer/`: the NSIS installer script.
-- `tests/`: tests for the sound processing, the Equalizer APO setup, the move from Mono Mic and the updater.
-- `publish/README.txt`: the Read me first file shipped with the app.
+- `README.md`: this file.
+- `LICENSE`: the MicTune License. `NOTICE.txt` and `LICENSES.txt`: the third-party notices.
+- `build-release.sh`: the Linux script that builds the app, the installer and the zips.
 - `docs/`: guides (shortcut keys, voice clean-up, releasing).
 - `releases/`: release notes for every version.
 
 ## Plugin DLL
 
-`plugin/MicTuneDynamics.dll` is committed on purpose, so `./build-release.sh` works without MinGW-w64. If MinGW-w64 is installed, the script rebuilds it from `plugin/*.c`.
+MicTune 1.7.3.0 and later do not build or ship a separate plugin DLL: the app does the voice clean-up itself, so `./build-release.sh` needs no MinGW-w64.
 
 ## License
 
