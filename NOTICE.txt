@@ -1,7 +1,7 @@
-MicTune 1.7.3.0 - NOTICE
+MicTune 1.7.3.1 - NOTICE
 
 1. MicTune microphone filter (MicTuneAPO.dll)
-MicTuneAPO.dll is MicTune's own audio processing object for the Windows audio engine, written for MicTune by John Carlo Rayo / JC Fries Studio, 2026. It is written against Microsoft's audio processing object documentation and samples: the IAudioProcessingObject, IAudioProcessingObjectRT, IAudioProcessingObjectConfiguration and IAudioSystemEffects2 interfaces, and the COM aggregation rules an audio processing object is created under. It contains no code from another audio processing object project.
+MicTuneAPO.dll is MicTune's own audio processing object for the Windows audio engine, written for MicTune by JC Fries Studio, 2026. It is written against Microsoft's audio processing object documentation and samples: the IAudioProcessingObject, IAudioProcessingObjectRT, IAudioProcessingObjectConfiguration and IAudioSystemEffects2 interfaces, and the COM aggregation rules an audio processing object is created under. It contains no code from another audio processing object project.
 The sound it applies is MicTune's own code too: plugin/mm_chain.h (equalizer, s-boost, compressor, safety limiter), plugin/mm_voice.h (voice clean-up) and apo/mm_apo_glue.h, the same code the app and the C tests run.
 The registry values MicTune reads and writes in order to attach the filter to a microphone (the FxProperties slot value name, the pre-mix and post-mix effect GUIDs, DisableProtectedAudioDG) describe how Windows attaches an audio processing object. They are facts about Windows, not code; MicTune needs them to register the filter and to refuse a microphone that another audio effect program is attached to.
 MicTune's own licence is in LICENSE and COPYING.txt.
