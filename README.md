@@ -31,7 +31,7 @@ The s-boost lives in the plugin (`plugin/mm_sibilance.h`), between the equalizer
 the energy around the s band with the low band of the voice and adds the s band back, louder, only while an "s"
 stands out. A gate keeps quiet hiss from being boosted. It is on by default (6 dB at 6000 Hz, sensitivity -18 dB,
 release 35 ms) and is tuned with these DWORD values in `HKLM\SOFTWARE\JCFriesStudio\MicTune\Sound`
-(MicTune 1.2.3 sets them from its Equalizer window, Alt+E, and the "Fix weak S" list in the main window; edit them by hand only for fine tuning, see `docs/SBOOST-TUNING.reg`):
+(MicTune 1.2.3 sets them from its Equalizer window, Alt+E, and the "Fix weak S" list in the main window; edit them by hand only for fine tuning):
 
 - `SBoostOn`: 1 on, 0 off.
 - `SBoost`: most boost in tenths of a dB plus 100000 (100060 = 6.0 dB; 0 to 12 dB).
@@ -60,8 +60,8 @@ See [docs/RELEASING.md](docs/RELEASING.md) for how to publish a release so that 
 - `installer/`: the NSIS installer script.
 - `tests/`: tests for the sound processing, the Equalizer APO setup, the move from Mono Mic and the updater.
 - `publish/README.txt`: the Read me first file shipped with the app.
-- `docs/`: guides and tuning notes (shortcut keys, voice clean-up, S-boost tuning, releasing).
-- `releases/`: release notes for every version; `releases/archive/` holds the per-release commit checklists.
+- `docs/`: guides (shortcut keys, voice clean-up, releasing).
+- `releases/`: release notes for every version.
 
 ## Plugin DLL
 
@@ -75,6 +75,6 @@ Credits to JC Fries Studio.
 
 ## 1.4.0: own mic filter (experimental) and license
 
-- `apo/` holds `MicTuneAPO.cpp`, the experimental audio processing object that runs the voice clean-up inside Windows (see `releases/RELEASE-NOTES-1.4.0.md`). Build it with `apo/build-apo.sh` (Zig, plus Microsoft's three APO headers, see the script).
+- `apo/` holds `MicTuneAPO.cpp`, the experimental audio processing object that runs the voice clean-up inside Windows. Build it with `apo/build-apo.sh` (Zig, plus Microsoft's three APO headers, see the script).
 - `src/OwnApo.cs` installs and removes it. The install and the rollback have not been run on Windows.
 - License: the MicTune License (`LICENSE`, `COPYING.txt`, `NOTICE.txt`). Free to download and use, including at paid events; not open source: no selling, sharing, changing or reverse engineering.
