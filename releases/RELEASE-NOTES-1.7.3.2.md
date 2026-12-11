@@ -6,8 +6,7 @@ This build carries the About screen: Contact developer opens the issues page, an
 
 ## Licence
 
-- MicTune is no longer GPL. `LICENSE` and `publish/COPYING.txt` now hold the MicTune License: free to download and use on any number of your own computers, including at paid events, in a venue, a school or a business; not open source; no selling, sharing, redistributing, changing or reverse engineering; the names and logos stay JC Fries Studio's.
-- The wording follows the DropDeck License, so the two products read the same way.
+- MicTune is no longer GPL. `LICENSE` and `publish/COPYING.txt` now hold the MicTune License: free to download and use on any number of your own computers; not open source; no selling, sharing, redistributing, changing or reverse engineering; the names and logos stay JC Fries Studio's.
 - `NOTICE.txt` and `publish/NOTICE.txt`: section 1 no longer says the filter is built on another project or that MicTune is GPL. It now says what is true: the filter is MicTune's own code, written against Microsoft's audio processing object documentation, and the registry value names and effect GUIDs it uses are facts about Windows. Section 7 says what MicTune's own licence is. The other sections (SDK headers, NAudio, Zig, .NET, NVDA controller client) are unchanged.
 - `publish/LICENSES.txt` now lists what actually ships: NAudio 2.2.1 (MIT), the .NET 10 runtime and Windows Forms (MIT), and nvdaControllerClient.dll 2026.3.2 (LGPL 2.1, full text included). NSIS, Zig and the Windows SDK headers are listed as build tools only. The old text about the compressor plugin being written against a VST layout, and the mention of Equalizer APO as something MicTune works with, are gone.
 
