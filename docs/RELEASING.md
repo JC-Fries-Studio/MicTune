@@ -1,9 +1,9 @@
-# Publishing MicTune on GitHub
+# Publishing SoundSetup on GitHub
 
-Short steps, written for a screen reader. MicTune checks this address for updates:
-https://api.github.com/repos/JC-Fries-Studio/MicTune/releases/latest
+Short steps, written for a screen reader. SoundSetup checks this address for updates:
+https://api.github.com/repos/JC-Fries-Studio/SoundSetup/releases/latest
 
-So the organization must be named exactly JC-Fries-Studio, the repository exactly MicTune, and it must be public.
+So the organization must be named exactly JC-Fries-Studio, the repository exactly SoundSetup, and it must be public.
 
 ## 1. Create the free organization JC-Fries-Studio (one time)
 
@@ -18,11 +18,11 @@ So the organization must be named exactly JC-Fries-Studio, the repository exactl
 
 You are the owner of the organization. The links show JC-Fries-Studio, not carlo1996.
 
-## 2. Create the public repository MicTune inside it (one time)
+## 2. Create the public repository SoundSetup inside it (one time)
 
 1. Go to https://github.com/organizations/JC-Fries-Studio/repositories/new
    (or open the organization page, then the Repositories tab, then New repository).
-2. Owner: JC-Fries-Studio. Repository name: MicTune
+2. Owner: JC-Fries-Studio. Repository name: SoundSetup
 3. Description (optional): Stereo microphone to clear mono, with equalizer and compressor. By JC Fries Studio.
 4. Choose Public.
 5. Leave "Add a README file", .gitignore and license all unchecked. The repository must be empty.
@@ -34,21 +34,21 @@ If you already have the repository on your computer, unzip the main repo zip ove
 
 ```
 cd path\to\MicTune-git
-git remote add origin https://github.com/JC-Fries-Studio/MicTune.git
+git remote add origin https://github.com/JC-Fries-Studio/SoundSetup.git
 git push -u origin main
 git push origin --tags
 ```
 
 When Git asks you to sign in, a browser window opens; sign in as carlo1996 and choose Authorize. If you are asked for a password in the console, use a personal access token instead (GitHub, Settings, Developer settings, Personal access tokens), not your account password.
 
-If `git remote add` says the remote already exists, type `git remote set-url origin https://github.com/JC-Fries-Studio/MicTune.git` instead.
+If `git remote add` says the remote already exists, type `git remote set-url origin https://github.com/JC-Fries-Studio/SoundSetup.git` instead.
 
 ## 4. Create the release (example: v1.6.0, notes in RELEASE-NOTES-1.6.0.md)
 
-1. Go to https://github.com/JC-Fries-Studio/MicTune/releases/new
+1. Go to https://github.com/JC-Fries-Studio/SoundSetup/releases/new
 2. "Choose a tag": type v1.6.0 and pick the existing tag v1.6.0 (it was pushed in step 3).
 3. Release title: MicTune 1.6.0
-4. Description: the release notes. MicTune shows them in its update message, so plain short lines read best. For example:
+4. Description: the release notes. SoundSetup shows them in its update message, so plain short lines read best. For example:
    New name: MicTune (was Mono Mic). Installs over Mono Mic and keeps your settings.
    Automatic updates from GitHub.
 5. Attach the files. Press "Attach binaries by dropping them here or selecting them" and choose these four files. Do not rename them:
@@ -59,7 +59,7 @@ If `git remote add` says the remote already exists, type `git remote set-url ori
 6. Leave "Set as a pre-release" unchecked. Keep "Set as the latest release" checked.
 7. Wait until every file has finished uploading, then press Publish release.
 
-The Setup exe and its .sha256 file are the two files the auto-update needs. Without the .sha256 file, MicTune refuses to install the update.
+The Setup exe and its .sha256 file are the two files the auto-update needs. Without the .sha256 file, SoundSetup refuses to install the update.
 
 ## Every future update
 
@@ -80,11 +80,11 @@ git push origin v1.6.0
    - MicTune-1.6.0-Setup.exe.sha256
    - MicTune-1.6.0-portable.zip
 
-Rules MicTune's updater relies on:
+Rules SoundSetup's updater relies on:
 
 - The tag is v plus the version: v1.6.0. A higher number than the installed version is offered as an update.
 - The installer is named MicTune-<version>-Setup.exe.
 - The checksum file is named exactly like the installer plus .sha256, and holds its SHA-256 (the build script makes it). If you make it by hand on Windows: `certutil -hashfile MicTune-1.6.0-Setup.exe SHA256` and save the hash line in the .sha256 file. A file named SHA256SUMS.txt listing the Setup also works.
 - Drafts and pre-releases are ignored. Only the release marked Latest counts.
 
-Within about a day, every MicTune with automatic checks on will offer the update. Check for updates (Alt+O) finds it right away.
+Within about a day, every SoundSetup with automatic checks on will offer the update. Check for updates (Alt+O) finds it right away.
