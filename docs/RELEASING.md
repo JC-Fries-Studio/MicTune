@@ -30,10 +30,10 @@ You are the owner of the organization. The links show JC-Fries-Studio, not carlo
 
 ## 3. Push the code (one time)
 
-If you already have the repository on your computer, unzip the main repo zip over it, then run `git add -A`, `git commit -m "1.6.2: EQ, compressor, S-boost and voice clean-up apply live per microphone"`, `git tag v1.6.2`, `git push`, `git push origin v1.6.2`. For a first push, unzip MicTune-git.zip (the folder MicTune-git with the history). You need Git for Windows (https://git-scm.com/download/win). Open Command Prompt or PowerShell and type:
+If you already have the repository on your computer, unzip the main repo zip over it, then run `git add -A`, `git commit -m "1.6.2: EQ, compressor, S-boost and voice clean-up apply live per microphone"`, `git tag v1.6.2`, `git push`, `git push origin v1.6.2`. For a first push, unzip SoundSetup-git.zip (the folder SoundSetup-git with the history). You need Git for Windows (https://git-scm.com/download/win). Open Command Prompt or PowerShell and type:
 
 ```
-cd path\to\MicTune-git
+cd path\to\SoundSetup-git
 git remote add origin https://github.com/JC-Fries-Studio/SoundSetup.git
 git push -u origin main
 git push origin --tags
